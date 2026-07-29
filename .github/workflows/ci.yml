@@ -33,7 +33,7 @@ jobs:
         run: npm ci
 
       - name: Build Backend
-        run: npm run build
+        run: npm start
 
   frontend:
     name: Frontend Build
